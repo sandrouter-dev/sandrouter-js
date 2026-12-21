@@ -1,0 +1,25 @@
+{
+  "name": "sandrouter",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for Sandrouter: one API key for sandboxes from every provider",
+  "license": "Apache-2.0",
+  "homepage": "https://sandrouter.dev",
+  "repository": { "type": "git", "url": "git+https://github.com/sandrouter-dev/sandrouter-js.git" },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./e2b": { "types": "./dist/e2b.d.ts", "default": "./dist/e2b.js" }
+  },
+  "files": ["dist/", "README.md", "LICENSE", "NOTICE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node smoke_test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "typescript": "5.9.3"
+  }
+}
